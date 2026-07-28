@@ -1,30 +1,38 @@
 <?php
 return [
     'backend' => [
-        'frontName' => 'admin_uqyld0'
-    ],
-    'cache' => [
-        'graphql' => [
-            'id_salt' => 'nQjZ78TbJUyity0KJrB5aAKi89tIb7yI'
-        ],
-        'frontend' => [
-            'default' => [
-                'id_prefix' => '69d_'
-            ],
-            'page_cache' => [
-                'id_prefix' => '69d_'
-            ]
-        ],
-        'allow_parallel_generation' => false
+        'frontName' => 'admin_ddev'
     ],
     'remote_storage' => [
         'driver' => 'file'
+    ],
+    'cache' => [
+        'graphql' => [
+            'id_salt' => 'NoYmH2gayOihJOqH14P7CGlxgeTw5jGn'
+        ],
+        'frontend' => [
+            'default' => [
+                'id_prefix' => '69d_',
+                'backend_options' => [
+                    'serializer' => 'igbinary'
+                ]
+            ],
+            'page_cache' => [
+                'id_prefix' => '69d_',
+                'backend_options' => [
+                    'serializer' => 'igbinary'
+                ]
+            ]
+        ]
+    ],
+    'config' => [
+        'async' => 0
     ],
     'queue' => [
         'consumers_wait_for_messages' => 1
     ],
     'crypt' => [
-        'key' => '9ed458689aaaec5be31a4d91a9a50337'
+        'key' => 'base64Me/1NM8Qk+OHgUsT2FULI78wfw5EVoH9EvELcPbNDA4='
     ],
     'db' => [
         'table_prefix' => '',
@@ -36,7 +44,6 @@ return [
                 'password' => 'db',
                 'model' => 'mysql4',
                 'engine' => 'innodb',
-                'initStatements' => 'SET NAMES utf8;',
                 'active' => '1',
                 'driver_options' => [
                     1014 => false
@@ -72,6 +79,7 @@ return [
         'customer_notification' => 1,
         'config_integration' => 1,
         'config_integration_api' => 1,
+        'graphql_query_resolver_result' => 1,
         'full_page' => 1,
         'config_webservice' => 1,
         'translate' => 1
@@ -80,6 +88,6 @@ return [
         'testpkgmagento2.ddev.site'
     ],
     'install' => [
-        'date' => 'Mon, 04 Mar 2024 23:56:22 +0000'
+        'date' => 'Tue, 28 Jul 2026 22:08:06 +0000'
     ]
 ];

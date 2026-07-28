@@ -1,8 +1,24 @@
 (function(require){
 (function() {
 /**
- * Copyright © Magento, Inc. All rights reserved.
- * See COPYING.txt for license details.
+ * Copyright 2024 Adobe
+ * All Rights Reserved.
+ */
+
+var config = {
+    map: {
+        '*': {
+            'nonceInjector': 'Magento_Csp/js/nonce-injector'
+        }
+    }
+};
+
+require.config(config);
+})();
+(function() {
+/**
+ * Copyright 2021 Adobe
+ * All Rights Reserved.
  */
 
 var config = {
@@ -17,8 +33,8 @@ require.config(config);
 })();
 (function() {
 /**
- * Copyright © Magento, Inc. All rights reserved.
- * See COPYING.txt for license details.
+ * Copyright 2014 Adobe
+ * All Rights Reserved.
  */
 
 var config = {
@@ -29,7 +45,6 @@ var config = {
             'knockout': 'knockoutjs/knockout',
             'mageUtils': 'mage/utils/main',
             'rjsResolver': 'mage/requirejs/resolver',
-            'jquery-ui-modules/core': 'jquery/ui-modules/core',
             'jquery-ui-modules/accordion': 'jquery/ui-modules/widgets/accordion',
             'jquery-ui-modules/autocomplete': 'jquery/ui-modules/widgets/autocomplete',
             'jquery-ui-modules/button': 'jquery/ui-modules/widgets/button',
@@ -84,7 +99,7 @@ var config = {
     },
     paths: {
         'jquery/validate': 'jquery/jquery.validate',
-        'jquery/file-uploader': 'jquery/fileUploader/jquery.fileuploader',
+        'jquery/uppy-core': 'jquery/uppy/dist/uppy.min',
         'prototype': 'legacy-build.min',
         'jquery/jquery-storageapi': 'js-storage/storage-wrapper',
         'text': 'mage/requirejs/text',
@@ -112,8 +127,8 @@ require.config(config);
 })();
 (function() {
 /**
- * Copyright © Magento, Inc. All rights reserved.
- * See COPYING.txt for license details.
+ * Copyright 2014 Adobe
+ * All Rights Reserved.
  */
 
 var config = {
@@ -183,8 +198,24 @@ require.config(config);
 })();
 (function() {
 /**
- * Copyright © Magento, Inc. All rights reserved.
- * See COPYING.txt for license details.
+ * Copyright 2020 Adobe
+ * All Rights Reserved.
+ */
+
+var config = {
+    map: {
+        '*': {
+            escaper: 'Magento_Security/js/escaper'
+        }
+    }
+};
+
+require.config(config);
+})();
+(function() {
+/**
+ * Copyright 2014 Adobe
+ * All Rights Reserved.
  */
 
 var config = {
@@ -208,41 +239,8 @@ require.config(config);
 })();
 (function() {
 /**
- * Copyright © Magento, Inc. All rights reserved.
- * See COPYING.txt for license details.
- */
-
-var config = {
-    map: {
-        '*': {
-            escaper: 'Magento_Security/js/escaper'
-        }
-    }
-};
-
-require.config(config);
-})();
-(function() {
-/**
- * Copyright © Magento, Inc. All rights reserved.
- * See COPYING.txt for license details.
- */
-
-var config = {
-    map: {
-        '*': {
-            quickSearch: 'Magento_Search/js/form-mini',
-            'Magento_Search/form-mini': 'Magento_Search/js/form-mini'
-        }
-    }
-};
-
-require.config(config);
-})();
-(function() {
-/**
- * Copyright © Magento, Inc. All rights reserved.
- * See COPYING.txt for license details.
+ * Copyright 2019 Adobe
+ * All Rights Reserved.
  */
 
 var config = {
@@ -252,7 +250,8 @@ var config = {
             priceOptionDate:      'Magento_Catalog/js/price-option-date',
             priceOptionFile:      'Magento_Catalog/js/price-option-file',
             priceOptions:         'Magento_Catalog/js/price-options',
-            priceUtils:           'Magento_Catalog/js/price-utils'
+            priceUtils:           'Magento_Catalog/js/price-utils',
+            catalogAddToCart:       'Magento_Catalog/js/catalog-add-to-cart'
         }
     }
 };
@@ -261,8 +260,8 @@ require.config(config);
 })();
 (function() {
 /**
- * Copyright © Magento, Inc. All rights reserved.
- * See COPYING.txt for license details.
+ * Copyright 2014 Adobe
+ * All Rights Reserved.
  */
 
 var config = {
@@ -272,8 +271,7 @@ var config = {
             relatedProducts:        'Magento_Catalog/js/related-products',
             upsellProducts:         'Magento_Catalog/js/upsell-products',
             productListToolbarForm: 'Magento_Catalog/js/product/list/toolbar',
-            catalogGallery:         'Magento_Catalog/js/gallery',
-            catalogAddToCart:       'Magento_Catalog/js/catalog-add-to-cart'
+            catalogGallery:         'Magento_Catalog/js/gallery'
         }
     },
     config: {
@@ -289,40 +287,8 @@ require.config(config);
 })();
 (function() {
 /**
- * Copyright © Magento, Inc. All rights reserved.
- * See COPYING.txt for license details.
- */
-
-var config = {
-    map: {
-        '*': {
-            addToCart: 'Magento_Msrp/js/msrp'
-        }
-    }
-};
-
-require.config(config);
-})();
-(function() {
-/**
- * Copyright © Magento, Inc. All rights reserved.
- * See COPYING.txt for license details.
- */
-
-var config = {
-    map: {
-        '*': {
-            catalogSearch: 'Magento_CatalogSearch/form-mini'
-        }
-    }
-};
-
-require.config(config);
-})();
-(function() {
-/**
- * Copyright © Magento, Inc. All rights reserved.
- * See COPYING.txt for license details.
+ * Copyright 2014 Adobe
+ * All Rights Reserved.
  */
 
 var config = {
@@ -338,8 +304,41 @@ require.config(config);
 })();
 (function() {
 /**
- * Copyright © Magento, Inc. All rights reserved.
- * See COPYING.txt for license details.
+ * Copyright 2014 Adobe
+ * All Rights Reserved.
+ */
+
+var config = {
+    map: {
+        '*': {
+            addToCart: 'Magento_Msrp/js/msrp'
+        }
+    }
+};
+
+require.config(config);
+})();
+(function() {
+/**
+ * Copyright 2014 Adobe
+ * All Rights Reserved.
+ */
+
+var config = {
+    map: {
+        '*': {
+            quickSearch: 'Magento_Search/js/form-mini',
+            'Magento_Search/form-mini': 'Magento_Search/js/form-mini'
+        }
+    }
+};
+
+require.config(config);
+})();
+(function() {
+/**
+ * Copyright 2014 Adobe
+ * All Rights Reserved.
  */
 
 var config = {
@@ -357,8 +356,8 @@ require.config(config);
 })();
 (function() {
 /**
- * Copyright © Magento, Inc. All rights reserved.
- * See COPYING.txt for license details.
+ * Copyright 2014 Adobe
+ * All Rights Reserved.
  */
 
 var config = {
@@ -385,165 +384,8 @@ require.config(config);
 })();
 (function() {
 /**
- * Copyright © Magento, Inc. All rights reserved.
- * See COPYING.txt for license details.
- */
-
-var config = {
-    map: {
-        '*': {
-            requireCookie: 'Magento_Cookie/js/require-cookie',
-            cookieNotices: 'Magento_Cookie/js/notices'
-        }
-    }
-};
-
-require.config(config);
-})();
-(function() {
-/**
- * Copyright © Magento, Inc. All rights reserved.
- * See COPYING.txt for license details.
- */
-
-var config = {
-    map: {
-        '*': {
-            downloadable: 'Magento_Downloadable/js/downloadable',
-            'Magento_Downloadable/downloadable': 'Magento_Downloadable/js/downloadable'
-        }
-    }
-};
-
-require.config(config);
-})();
-(function() {
-/**
- * Copyright © Magento, Inc. All rights reserved.
- * See COPYING.txt for license details.
- */
-
-var config = {
-    map: {
-        '*': {
-            bundleOption:   'Magento_Bundle/bundle',
-            priceBundle:    'Magento_Bundle/js/price-bundle',
-            slide:          'Magento_Bundle/js/slide',
-            productSummary: 'Magento_Bundle/js/product-summary'
-        }
-    }
-};
-
-require.config(config);
-})();
-(function() {
-/**
- * Copyright © Magento, Inc. All rights reserved.
- * See COPYING.txt for license details.
- */
-
-var config = {
-    map: {
-        '*': {
-            giftOptions:    'Magento_GiftMessage/js/gift-options',
-            'Magento_GiftMessage/gift-options':    'Magento_GiftMessage/js/gift-options'
-        }
-    }
-};
-
-require.config(config);
-})();
-(function() {
-/**
- * Copyright © Magento, Inc. All rights reserved.
- * See COPYING.txt for license details.
- */
-
-var config = {
-    deps: [],
-    shim: {
-        'chartjs/chartjs-adapter-moment': ['moment'],
-        'chartjs/es6-shim.min': {},
-        'tiny_mce_5/tinymce.min': {
-            exports: 'tinyMCE'
-        }
-    },
-    paths: {
-        'ui/template': 'Magento_Ui/templates'
-    },
-    map: {
-        '*': {
-            uiElement:      'Magento_Ui/js/lib/core/element/element',
-            uiCollection:   'Magento_Ui/js/lib/core/collection',
-            uiComponent:    'Magento_Ui/js/lib/core/collection',
-            uiClass:        'Magento_Ui/js/lib/core/class',
-            uiEvents:       'Magento_Ui/js/lib/core/events',
-            uiRegistry:     'Magento_Ui/js/lib/registry/registry',
-            consoleLogger:  'Magento_Ui/js/lib/logger/console-logger',
-            uiLayout:       'Magento_Ui/js/core/renderer/layout',
-            buttonAdapter:  'Magento_Ui/js/form/button-adapter',
-            chartJs:        'chartjs/Chart.min',
-            'chart.js':     'chartjs/Chart.min',
-            tinymce:        'tiny_mce_5/tinymce.min',
-            wysiwygAdapter: 'mage/adminhtml/wysiwyg/tiny_mce/tinymce5Adapter'
-        }
-    }
-};
-
-require.config(config);
-})();
-(function() {
-/**
- * Copyright © Magento, Inc. All rights reserved.
- * See COPYING.txt for license details.
- */
-
-var config = {
-    deps: [
-        'Magento_Ui/js/core/app'
-    ]
-};
-
-require.config(config);
-})();
-(function() {
-/**
- * Copyright © Magento, Inc. All rights reserved.
- * See COPYING.txt for license details.
- */
-
-var config = {
-    map: {
-        '*': {
-            pageCache:  'Magento_PageCache/js/page-cache'
-        }
-    },
-    deps: ['Magento_PageCache/js/form-key-provider']
-};
-
-require.config(config);
-})();
-(function() {
-/**
- * Copyright © Magento, Inc. All rights reserved.
- * See COPYING.txt for license details.
- */
-
-var config = {
-    map: {
-        '*': {
-            captcha: 'Magento_Captcha/js/captcha',
-            'Magento_Captcha/captcha': 'Magento_Captcha/js/captcha'
-        }
-    }
-};
-
-require.config(config);
-})();
-(function() {
-/**
- * Copyright © Magento, Inc. All rights reserved.
- * See COPYING.txt for license details.
+ * Copyright 2014 Adobe
+ * All Rights Reserved.
  */
 
 var config = {
@@ -565,8 +407,250 @@ require.config(config);
 })();
 (function() {
 /**
- * Copyright © Magento, Inc. All rights reserved.
- * See COPYING.txt for license details.
+ * Copyright 2015 Adobe
+ * All Rights Reserved.
+ */
+
+var config = {
+    map: {
+        '*': {
+            requireCookie: 'Magento_Cookie/js/require-cookie',
+            cookieNotices: 'Magento_Cookie/js/notices'
+        }
+    }
+};
+
+require.config(config);
+})();
+(function() {
+/**
+ * Copyright 2014 Adobe
+ * All Rights Reserved.
+ */
+
+var config = {
+    map: {
+        '*': {
+            bundleOption:   'Magento_Bundle/bundle',
+            priceBundle:    'Magento_Bundle/js/price-bundle',
+            slide:          'Magento_Bundle/js/slide',
+            productSummary: 'Magento_Bundle/js/product-summary'
+        }
+    },
+    config: {
+        mixins: {
+            'mage/validation': {
+                'Magento_Bundle/js/validation': true
+            }
+        }
+    }
+};
+
+require.config(config);
+})();
+(function() {
+/**
+ * Copyright 2014 Adobe
+ * All Rights Reserved.
+ */
+
+var config = {
+    map: {
+        '*': {
+            downloadable: 'Magento_Downloadable/js/downloadable',
+            'Magento_Downloadable/downloadable': 'Magento_Downloadable/js/downloadable'
+        }
+    }
+};
+
+require.config(config);
+})();
+(function() {
+/**
+ * Copyright 2014 Adobe
+ * All Rights Reserved.
+ */
+
+var config = {
+    map: {
+        '*': {
+            subscriptionStatusResolver: 'Magento_Newsletter/js/subscription-status-resolver',
+            newsletterSignUp:  'Magento_Newsletter/js/newsletter-sign-up'
+        }
+    }
+};
+
+require.config(config);
+})();
+(function() {
+/**
+ * Copyright 2014 Adobe
+ * All Rights Reserved.
+ */
+
+var config = {
+    map: {
+        '*': {
+            catalogSearch: 'Magento_CatalogSearch/form-mini'
+        }
+    }
+};
+
+require.config(config);
+})();
+(function() {
+/**
+ * Copyright 2014 Adobe
+ * All Rights Reserved.
+ */
+
+var config = {
+    map: {
+        '*': {
+            giftOptions:    'Magento_GiftMessage/js/gift-options',
+            'Magento_GiftMessage/gift-options':    'Magento_GiftMessage/js/gift-options'
+        }
+    }
+};
+
+require.config(config);
+})();
+(function() {
+/**
+ * Copyright 2014 Adobe
+ * All Rights Reserved.
+ */
+
+var config = {
+    deps: [],
+    shim: {
+        'chartjs/chartjs-adapter-moment': ['moment'],
+        'chartjs/es6-shim.min': {},
+        'hugerte/hugerte.min': {
+            exports: 'hugerte',
+            init: function () {
+                'use strict';
+                window.tinymce = window.hugerte;
+                window.tinyMCE = window.hugerte;
+                return window.hugerte;
+            }
+        }
+    },
+    paths: {
+        'ui/template': 'Magento_Ui/templates'
+    },
+    map: {
+        '*': {
+            uiElement:      'Magento_Ui/js/lib/core/element/element',
+            uiCollection:   'Magento_Ui/js/lib/core/collection',
+            uiComponent:    'Magento_Ui/js/lib/core/collection',
+            uiClass:        'Magento_Ui/js/lib/core/class',
+            uiEvents:       'Magento_Ui/js/lib/core/events',
+            uiRegistry:     'Magento_Ui/js/lib/registry/registry',
+            consoleLogger:  'Magento_Ui/js/lib/logger/console-logger',
+            uiLayout:       'Magento_Ui/js/core/renderer/layout',
+            buttonAdapter:  'Magento_Ui/js/form/button-adapter',
+            chartJs:        'chartjs/Chart.min',
+            'chart.js':     'chartjs/Chart.min',
+            tinymce:        'hugerte/hugerte.min',
+            wysiwygAdapter: 'mage/adminhtml/wysiwyg/tiny_mce/tinymceAdapter'
+        }
+    }
+};
+
+require.config(config);
+})();
+(function() {
+/**
+ * Copyright 2021 Adobe
+ * All Rights Reserved.
+ */
+
+var config = {
+    deps: [
+        'Magento_Ui/js/core/app'
+    ]
+};
+
+require.config(config);
+})();
+(function() {
+/**
+ * Copyright 2014 Adobe
+ * All Rights Reserved.
+ */
+
+var config = {
+    map: {
+        '*': {
+            pageCache:  'Magento_PageCache/js/page-cache'
+        }
+    },
+    deps: ['Magento_PageCache/js/form-key-provider']
+};
+
+require.config(config);
+})();
+(function() {
+/**
+ * Copyright 2023 Adobe
+ * All Rights Reserved.
+ */
+
+var config = {
+    map: {
+        '*': {
+            groupedProduct: 'Magento_GroupedProduct/js/grouped-product'
+        }
+    }
+};
+
+require.config(config);
+})();
+(function() {
+/**
+ * Copyright 2014 Adobe
+ * All Rights Reserved.
+ */
+
+var config = {
+    map: {
+        '*': {
+            captcha: 'Magento_Captcha/js/captcha',
+            'Magento_Captcha/captcha': 'Magento_Captcha/js/captcha'
+        }
+    }
+};
+
+require.config(config);
+})();
+(function() {
+/**
+ * Copyright 2020 Adobe
+ * All Rights Reserved.
+ */
+
+var config = {
+    map: {
+        '*': {
+            configurableVariationQty: 'Magento_InventoryConfigurableProductFrontendUi/js/configurable-variation-qty'
+        }
+    },
+    config: {
+        mixins: {
+            'Magento_ConfigurableProduct/js/configurable': {
+                'Magento_InventoryConfigurableProductFrontendUi/js/configurable': true
+            }
+        }
+    }
+};
+
+require.config(config);
+})();
+(function() {
+/**
+ * Copyright 2014 Adobe
+ * All Rights Reserved.
  */
 
 var config = {
@@ -586,8 +670,8 @@ require.config(config);
 })();
 (function() {
 /**
- * Copyright © Magento, Inc. All rights reserved.
- * See COPYING.txt for license details.
+ * Copyright 2014 Adobe
+ * All Rights Reserved.
  */
 
 var config = {
@@ -601,6 +685,11 @@ var config = {
 require.config(config);
 })();
 (function() {
+/**
+ * Copyright 2019 Adobe
+ * All Rights Reserved.
+ */
+
 var config = {
     config: {
         mixins: {
@@ -624,8 +713,8 @@ require.config(config);
 })();
 (function() {
 /**
- * Copyright © Magento, Inc. All rights reserved.
- * See COPYING.txt for license details.
+ * Copyright 2020 Adobe
+ * All Rights Reserved.
  */
 
 var config = {
@@ -642,25 +731,8 @@ require.config(config);
 })();
 (function() {
 /**
- * Copyright © Magento, Inc. All rights reserved.
- * See COPYING.txt for license details.
- */
-
-var config = {
-    map: {
-        '*': {
-            subscriptionStatusResolver: 'Magento_Newsletter/js/subscription-status-resolver',
-            newsletterSignUp:  'Magento_Newsletter/js/newsletter-sign-up'
-        }
-    }
-};
-
-require.config(config);
-})();
-(function() {
-/**
- * Copyright © Magento, Inc. All rights reserved.
- * See COPYING.txt for license details.
+ * Copyright 2020 Adobe
+ * All Rights Reserved.
  */
 
 var config = {
@@ -675,6 +747,21 @@ var config = {
             'Magento_Checkout/js/action/place-order': {
                 'Magento_SalesRule/js/model/place-order-mixin': true
             }
+        }
+    }
+};
+
+require.config(config);
+})();
+(function() {
+/**
+ * Copyright 2023 Adobe
+ * All Rights Reserved.
+ */
+var config = {
+    map: {
+        '*': {
+            'cancelOrderModal': 'Magento_OrderCancellationUi/js/cancel-order-modal'
         }
     }
 };
@@ -712,8 +799,8 @@ require.config(config);
 })();
 (function() {
 /**
- * Copyright © Magento, Inc. All rights reserved.
- * See COPYING.txt for license details.
+ * Copyright 2019 Adobe
+ * All Rights Reserved.
  */
 
 var config = {
@@ -736,8 +823,8 @@ require.config(config);
 })();
 (function() {
 /**
- * Copyright © Magento, Inc. All rights reserved.
- * See COPYING.txt for license details.
+ * Copyright 2015 Adobe
+ * All Rights Reserved.
  */
 
 var config = {
@@ -753,8 +840,8 @@ require.config(config);
 })();
 (function() {
 /**
- * Copyright © Magento, Inc. All rights reserved.
- * See COPYING.txt for license details.
+ * Copyright 2014 Adobe
+ * All Rights Reserved.
  */
 
 var config = {
@@ -771,8 +858,8 @@ require.config(config);
 })();
 (function() {
 /**
- * Copyright © Magento, Inc. All rights reserved.
- * See COPYING.txt for license details.
+ * Copyright 2018 Adobe
+ * All Rights Reserved.
  */
 
 var config = {
@@ -789,8 +876,8 @@ require.config(config);
 })();
 (function() {
 /**
- * Copyright © Magento, Inc. All rights reserved.
- * See COPYING.txt for license details.
+ * Copyright 2015 Adobe
+ * All Rights Reserved.
  */
 
 var config = {
@@ -813,8 +900,8 @@ require.config(config);
 })();
 (function() {
 /**
- * Copyright © Magento, Inc. All rights reserved.
- * See COPYING.txt for license details.
+ * Copyright 2015 Adobe
+ * All Rights Reserved.
  */
 
 var config = {
@@ -834,8 +921,8 @@ require.config(config);
 })();
 (function() {
 /**
- * Copyright © Magento, Inc. All rights reserved.
- * See COPYING.txt for license details.
+ * Copyright 2020 Adobe
+ * All Rights Reserved.
  */
 
 // eslint-disable-next-line no-unused-vars
@@ -857,13 +944,13 @@ require.config(config);
 })();
 (function() {
 /**
- * Copyright © Magento, Inc. All rights reserved.
- * See COPYING.txt for license details.
+ * Copyright 2020 Adobe
+ * All Rights Reserved.
  */
 
 /*eslint strict: ["error", "global"]*/
 
-'use strict';
+'use strict'; // eslint-disable-line
 
 var config = {
     config: {
@@ -879,8 +966,8 @@ require.config(config);
 })();
 (function() {
 /**
- * Copyright © Magento, Inc. All rights reserved.
- * See COPYING.txt for license details.
+ * Copyright 2020 Adobe
+ * All Rights Reserved.
  */
 
 // eslint-disable-next-line no-unused-vars
@@ -898,8 +985,8 @@ require.config(config);
 })();
 (function() {
 /**
- * Copyright © Magento, Inc. All rights reserved.
- * See COPYING.txt for license details.
+ * Copyright 2020 Adobe
+ * All Rights Reserved.
  */
 
 // eslint-disable-next-line no-unused-vars
@@ -924,6 +1011,84 @@ require.config(config);
 var config = {
     map: {
         '*': {
+            scriptLoader: 'Magento_PaymentServicesPaypal/js/lib/script-loader-wrapper',
+            paymentSdkLoader: 'Magento_PaymentServicesPaypal/js/lib/payment-sdk-loader',
+        }
+    },
+    shim: {
+        'Magento_PaymentServicesPaypal/js/lib/script-loader': {
+            init: function () {
+                'use strict';
+
+                return {
+                    load: window.paypalLoadScript,
+                    loadCustom: window.paypalLoadCustomScript
+                };
+            }
+        }
+    }
+};
+
+require.config(config);
+})();
+(function() {
+/**
+ * ADOBE CONFIDENTIAL
+ *
+ * Copyright 2022 Adobe
+ * All Rights Reserved.
+ *
+ * NOTICE: All information contained herein is, and remains
+ * the property of Adobe and its suppliers, if any. The intellectual
+ * and technical concepts contained herein are proprietary to Adobe
+ * and its suppliers and are protected by all applicable intellectual
+ * property laws, including trade secret and copyright laws.
+ * Dissemination of this information or reproduction of this material
+ * is strictly forbidden unless prior written permission is obtained
+ * from Adobe.
+ */
+
+var config = {
+    map: {
+        '*': {
+            'Magento_Vault/js/view/payment/vault': 'Magento_PaymentServicesPaypal/js/view/payment/vault'
+        }
+    },
+    config: {
+        mixins: {
+            'Magento_Checkout/js/model/payment-service': {
+                'Magento_PaymentServicesPaypal/js/model/payment-service-mixin': true
+            },
+            'Magento_Checkout/js/model/step-navigator': {
+                'Magento_PaymentServicesPaypal/js/model/step-navigator-mixin': true
+            },
+            'Magento_Checkout/js/view/form/element/email': {
+                'Magento_PaymentServicesPaypal/js/view/form/element/email-mixin': true
+            },
+            'Magento_Checkout/js/view/shipping': {
+                'Magento_PaymentServicesPaypal/js/view/shipping-mixin': true
+            },
+            'Magento_Checkout/js/view/shipping-information': {
+                'Magento_PaymentServicesPaypal/js/view/shipping-information-mixin': true
+            }
+        }
+    },
+    paths: {
+        fastlane: 'https://www.paypalobjects.com/connect-boba'
+    }
+};
+
+require.config(config);
+})();
+(function() {
+/**
+ * Copyright 2020 Adobe
+ * All Rights Reserved.
+ */
+
+var config = {
+    map: {
+        '*': {
             mageTranslationDictionary: 'Magento_Translation/js/mage-translation-dictionary'
         }
     },
@@ -936,8 +1101,8 @@ require.config(config);
 })();
 (function() {
 /**
- * Copyright © Magento, Inc. All rights reserved.
- * See COPYING.txt for license details.
+ * Copyright 2015 Adobe
+ * All Rights Reserved.
  */
 
 var config = {
@@ -954,31 +1119,8 @@ require.config(config);
 })();
 (function() {
 /**
- * Copyright © Magento, Inc. All rights reserved.
- * See COPYING.txt for license details.
- */
-
-var config = {
-    map: {
-        '*': {
-            configurableVariationQty: 'Magento_InventoryConfigurableProductFrontendUi/js/configurable-variation-qty'
-        }
-    },
-    config: {
-        mixins: {
-            'Magento_ConfigurableProduct/js/configurable': {
-                'Magento_InventoryConfigurableProductFrontendUi/js/configurable': true
-            }
-        }
-    }
-};
-
-require.config(config);
-})();
-(function() {
-/**
- * Copyright © Magento, Inc. All rights reserved.
- * See COPYING.txt for license details.
+ * Copyright 2019 Adobe
+ * All Rights Reserved.
  */
 
 var config = {
@@ -1001,8 +1143,8 @@ require.config(config);
 })();
 (function() {
 /**
- * Copyright © Magento, Inc. All rights reserved.
- * See COPYING.txt for license details.
+ * Copyright 2014 Adobe
+ * All Rights Reserved.
  */
 
 var config = {
@@ -1011,6 +1153,13 @@ var config = {
             'taxToggle': 'Magento_Weee/js/tax-toggle',
             'Magento_Weee/tax-toggle': 'Magento_Weee/js/tax-toggle'
         }
+    },
+    config: {
+        mixins: {
+            'Magento_Catalog/js/price-box': {
+                'Magento_Weee/js/price-box-mixin': true
+            }
+        }
     }
 };
 
@@ -1018,8 +1167,8 @@ require.config(config);
 })();
 (function() {
 /**
- * Copyright © Magento, Inc. All rights reserved.
- * See COPYING.txt for license details.
+ * Copyright 2011 Adobe
+ * All Rights Reserved.
  */
 
 var config = {
@@ -1029,6 +1178,13 @@ var config = {
             addToWishlist:  'Magento_Wishlist/js/add-to-wishlist',
             wishlistSearch: 'Magento_Wishlist/js/search'
         }
+    },
+    config: {
+        mixins: {
+            'Magento_Wishlist/js/view/wishlist': {
+                'Magento_Wishlist/js/view/wishlist-mixin': true
+            }
+        }
     }
 };
 
@@ -1037,34 +1193,68 @@ require.config(config);
 (function() {
 /**
  * Config to pull in all the relevant Braintree JS SDKs
- * @type {{paths: {braintreePayPalInContextCheckout: string, braintreePayPalCheckout: string, braintreeVenmo: string, braintreeHostedFields: string, braintreeDataCollector: string, braintreeThreeDSecure: string, braintreeGooglePay: string, braintreeApplePay: string, braintreeAch: string, braintreeLpm: string, googlePayLibrary: string}, map: {"*": {braintree: string}}}}
+ * @type {
+ *  paths: {
+ *      braintreePayPalInContextCheckout: string,
+ *      braintreePayPalCheckout: string,
+ *      braintreeVenmo: string,
+ *      braintreeHostedFields: string,
+ *      braintreeDataCollector: string,
+ *      braintreeThreeDSecure: string,
+ *      braintreeGooglePay: string,
+ *      braintreeApplePay: string,
+ *      braintreeAch: string,
+ *      braintreeLpm: string,
+ *      googlePayLibrary: string
+ * },
+ *  map: {
+ *      "*": {
+ *          braintree: string
+ *      }
+ *  }
+ * }
  */
 var config = {
     map: {
         '*': {
-            braintree: 'https://js.braintreegateway.com/web/3.94.0/js/client.min.js',
+            braintree: 'https://js.braintreegateway.com/web/3.123.1/js/client.min.js'
         }
     },
 
     paths: {
-        "braintreePayPalCheckout": "https://js.braintreegateway.com/web/3.94.0/js/paypal-checkout.min",
-        "braintreeHostedFields": "https://js.braintreegateway.com/web/3.94.0/js/hosted-fields.min",
-        "braintreeDataCollector": "https://js.braintreegateway.com/web/3.94.0/js/data-collector.min",
-        "braintreeThreeDSecure": "https://js.braintreegateway.com/web/3.94.0/js/three-d-secure.min",
-        "braintreeApplePay": 'https://js.braintreegateway.com/web/3.94.0/js/apple-pay.min',
-        "braintreeGooglePay": 'https://js.braintreegateway.com/web/3.94.0/js/google-payment.min',
-        "braintreeVenmo": 'https://js.braintreegateway.com/web/3.94.0/js/venmo.min',
-        "braintreeAch": "https://js.braintreegateway.com/web/3.94.0/js/us-bank-account.min",
-        "braintreeLpm": "https://js.braintreegateway.com/web/3.94.0/js/local-payment.min",
-        "googlePayLibrary": "https://pay.google.com/gp/p/js/pay",
-        "braintreePayPalInContextCheckout": "https://www.paypalobjects.com/api/checkout"
+        'braintreePayPalCheckout': 'https://js.braintreegateway.com/web/3.123.1/js/paypal-checkout.min',
+        'braintreeHostedFields': 'https://js.braintreegateway.com/web/3.123.1/js/hosted-fields.min',
+        'braintreeDataCollector': 'https://js.braintreegateway.com/web/3.123.1/js/data-collector.min',
+        'braintreeThreeDSecure': 'https://js.braintreegateway.com/web/3.123.1/js/three-d-secure.min',
+        'braintreeApplePay': 'https://js.braintreegateway.com/web/3.123.1/js/apple-pay.min',
+        'braintreeGooglePay': 'https://js.braintreegateway.com/web/3.123.1/js/google-payment.min',
+        'braintreeVenmo': 'https://js.braintreegateway.com/web/3.123.1/js/venmo.min',
+        'braintreeAch': 'https://js.braintreegateway.com/web/3.123.1/js/us-bank-account.min',
+        'braintreeLpm': 'https://js.braintreegateway.com/web/3.123.1/js/local-payment.min',
+        'googlePayLibrary': 'https://pay.google.com/gp/p/js/pay',
+        'braintreePayPalInContextCheckout': 'https://www.paypalobjects.com/api/checkout'
     }
 };
 
 require.config(config);
 })();
 (function() {
-var config = {
+/**
+ * ADOBE CONFIDENTIAL
+ *
+ * Copyright 2020 Adobe
+ * All Rights Reserved.
+ *
+ * NOTICE: All information contained herein is, and remains
+ * the property of Adobe and its suppliers, if any. The intellectual
+ * and technical concepts contained herein are proprietary to Adobe
+ * and its suppliers and are protected by all applicable intellectual
+ * property laws, including trade secret and copyright laws.
+ * Dissemination of this information or reproduction of this material
+ * is strictly forbidden unless prior written permission is obtained
+ * from Adobe.
+ */
+let config = {
     config: {
         mixins: {
             'Magento_Checkout/js/model/step-navigator': {
@@ -1075,6 +1265,12 @@ var config = {
             },
             'Magento_ReCaptchaWebapiUi/js/webapiReCaptchaRegistry': {
                 'PayPal_Braintree/js/reCaptcha/webapiReCaptchaRegistry-mixin': true
+            },
+            'Magento_CheckoutAgreements/js/view/checkout-agreements': {
+                'PayPal_Braintree/js/checkoutAgreements/view/checkout-agreements-mixin': true
+            },
+            'Magento_ReCaptchaFrontendUi/js/reCaptcha': {
+                'PayPal_Braintree/js/reCaptcha/recaptcha-mixin': true
             }
         }
     },
@@ -1083,14 +1279,17 @@ var config = {
             braintreeCheckoutPayPalAdapter: 'PayPal_Braintree/js/view/payment/adapter'
         }
     },
+    paths: {
+        'ApplePaySDK': 'https://applepay.cdn-apple.com/jsapi/v1.3.3/apple-pay-sdk'
+    }
 };
 
 require.config(config);
 })();
 (function() {
 /**
- * Copyright © Magento, Inc. All rights reserved.
- * See COPYING.txt for license details.
+ * Copyright 2017 Adobe
+ * All Rights Reserved.
  */
 
 var config = {
