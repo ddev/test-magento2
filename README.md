@@ -2,7 +2,7 @@
 
 To recreate:
 
-1. Do the normal quickstart setup for magento2, but use `ddev composer install --no-dev`
+1. Do the [normal quickstart setup for magento2](https://docs.ddev.com/en/stable/users/quickstart/#magento-2), but use `ddev composer install --no-dev`
 2. Log in to the site as admin using admin credentials and the admin URL listed in etc/app/env.php
 3. Catalog->Products->Add Product->Simple Product
 4. Create a project called unicycle with a picture `unicycle.jpg` from https://m.media-amazon.com/images/I/715LWvYxcLL._AC_SY879_.jpg or anywhere else.
